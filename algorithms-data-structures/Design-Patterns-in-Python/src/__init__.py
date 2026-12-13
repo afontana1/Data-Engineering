@@ -1,0 +1,1 @@
+"""Standalone design pattern examples."""
