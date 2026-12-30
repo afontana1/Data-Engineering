@@ -84,6 +84,7 @@
 - [Awesome Open Source Data Engineering](https://github.com/gunnarmorling/awesome-opensource-data-engineering)
 - [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
 - [data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
+- [Dat Engineering Interview Questions](https://github.com/OBenner/data-engineering-interview-questions)
 
 ### Design Tutorials & Hands-on Lakehouse Builds
 
