@@ -84,7 +84,7 @@
 - [Awesome Open Source Data Engineering](https://github.com/gunnarmorling/awesome-opensource-data-engineering)
 - [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
 - [data-engineering-zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
-- [Dat Engineering Interview Questions](https://github.com/OBenner/data-engineering-interview-questions)
+- [Data Engineering Interview Questions](https://github.com/OBenner/data-engineering-interview-questions)
 
 ### Design Tutorials & Hands-on Lakehouse Builds
 
@@ -97,6 +97,10 @@
 - [Lakehouse Project](https://github.com/tranthe170/NYC-Taxi-pipeline)
 - [Database Transactions](https://bbengfort.github.io/2017/12/psycopg2-transactions/)
 - [Introduction to the Databricks well-architected framework](https://learn.microsoft.com/en-us/azure/databricks/lakehouse-architecture/)
+- [Flink Training](https://github.com/apache/flink-training)
+- [Jaffle Shop](https://github.com/dbt-labs/jaffle-shop)
+- [Google Cloud Data Analytics Demo](https://github.com/GoogleCloudPlatform/data-analytics-golden-demo)
+- [Google Cloud Platform Microservices Demo](https://github.com/GoogleCloudPlatform/microservices-demo)
 
 ### System Design (Interview + References)
 
@@ -121,6 +125,7 @@
 - [Design Resources for Developers](https://github.com/bradtraversy/design-resources-for-developers)
 - [Awesome Javascript Interviews](https://github.com/rohan-paul/Awesome-JavaScript-Interviews)
 - [Tech Interview Handbook](https://github.com/yangshun/tech-interview-handbook)
+- [Data Engineering Interview Handbook](https://github.com/datadriven-io/data-engineering-interview-handbook)
 
 ### Patterns, Architecture, and Core Reading
 
@@ -174,10 +179,13 @@
 48. [awesome-system-design](https://github.com/madd86/awesome-system-design)
 49. [awesome-software-architecture](https://github.com/mehdihadeli/awesome-software-architecture)
 50. [Programming Principles](https://github.com/webpro/programming-principles)
+51. [Solutions Architecture](https://github.com/nholuongut/solution-architecture)
 
 ---
 
 ## Core Data Concepts
+
+- [Awesome Data Engineering](https://github.com/igorbarinov/awesome-data-engineering)
 
 1. [Data](https://en.wikipedia.org/wiki/Data_(computing))
 2. [Databases](https://en.wikipedia.org/wiki/Category:Databases)
@@ -576,6 +584,7 @@
 42. [pdfplumber](https://github.com/jsvine/pdfplumber)
 43. [camelot](https://github.com/camelot-dev/camelot)
 44. [ingestr](https://github.com/bruin-data/ingestr)
+45. [DB-GPT](https://github.com/eosphoros-ai/DB-GPT)
 
 ---
 
@@ -716,6 +725,7 @@
 66. [hamilton](https://github.com/DAGWorks-Inc/hamilton)
 67. [pachyderm](https://github.com/pachyderm/pachyderm)
 68. [elementary](https://github.com/elementary-data/elementary)
+69. [Koheesio](https://github.com/Nike-Inc/koheesio)
 
 ---
 
@@ -801,6 +811,8 @@
 ---
 
 ## Data Lineage, Discovery & Observability
+
+- [Open Observe](https://github.com/openobserve/openobserve)
 
 1. [bigquery-data-lineage](https://github.com/marcin-kolda/bigquery-data-lineage)
 2. [multi-data-lineage-capture-py](https://github.com/IBM/multi-data-lineage-capture-py)
